@@ -1,1 +1,1 @@
-- [Repository setup](https://github.com/admiral-team/admiralui-ios/wiki/Repository-setup)
+- [Repository setup](https://github.com/admiral-team/admiralui-flutter/wiki/Repository-setup)
