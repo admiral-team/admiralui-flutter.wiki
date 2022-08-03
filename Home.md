@@ -1,1 +1,2 @@
 - [Repository setup](https://github.com/admiral-team/admiralui-flutter/wiki/Repository-setup)
+- [Contributors](https://github.com/admiral-team/admiralui-flutter/wiki/Contributors)
