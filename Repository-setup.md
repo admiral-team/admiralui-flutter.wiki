@@ -1,7 +1,7 @@
 ## Setup and connection
 Examples of connecting the library using different dependency managers are located in the folder:
 ```
-Examples/
+example/
 ```
 
 1) Install library by following methods:
