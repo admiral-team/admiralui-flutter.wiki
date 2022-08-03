@@ -11,11 +11,14 @@ example/
 flutter pub add admiralui
 ```
 
-### You can add this command in your pubspec.yaml
+### You can add this command in your pubspec.yaml:
 ```
 dependencies:
   admiralui: ^0.0.1
+```
 
+### Manually by git:
+```
 dependencies:
   admiralui:
      git:
