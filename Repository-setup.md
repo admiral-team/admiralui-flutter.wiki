@@ -15,6 +15,12 @@ flutter pub add admiralui
 ```
 dependencies:
   admiralui: ^0.0.1
+
+dependencies:
+  admiralui:
+     git:
+       url: git://github.com/admiral-team/admiralui-flutter.git
+       ref: main
 ```
 
 2. Now in your Dart code, you can use:
